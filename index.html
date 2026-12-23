@@ -1,0 +1,1148 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>The Playground Vote — Everyone Gets a Say</title>
+    <meta
+      name="description"
+      content="An educational children's book written by Traci S. McIlwain and illustrated by Kiddoreads about fairness, community participation, voting, and conflict resolution."
+    />
+    <meta property="og:title" content="The Playground Vote — Everyone Gets a Say" />
+    <meta
+      property="og:description"
+      content="An educational children's book written by Traci S. McIlwain and illustrated by Kiddoreads about fairness, community participation, voting, and conflict resolution."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" type="image/jpeg" href="images/favicon.jpg" />
+
+    <!-- Brand Book Primary Typeface: Comic Neue + Readable Body Font: DM Sans -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Comic+Neue:ital,wght@0,400;0,700;1,400&family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- ======================================================================
+         SECTION 1: TOP NAVIGATION BAR
+         Sticky header with Book Title on the left and quick jump-links on right.
+         ====================================================================== -->
+    <header class="site-header">
+      <div class="container header-inner">
+        <!-- Left Zone: Book Title Wordmark -->
+        <a href="#story" class="brand-wordmark" data-nav="#story">
+          The Playground Vote
+        </a>
+
+        <!-- Middle Zone: Quick Jump Links (Desktop) -->
+        <nav class="desktop-nav" aria-label="Primary navigation">
+          <a href="#story" class="nav-link" data-nav="#story">The Story</a>
+          <a href="#characters" class="nav-link" data-nav="#characters">Characters</a>
+          <a href="#author" class="nav-link" data-nav="#author">About</a>
+        </nav>
+
+        <!-- Right Zone: Primary CTA (Desktop) + Mobile Menu Button -->
+        <div class="header-actions">
+          <a href="#buy" class="btn-park-green header-cta" data-nav="#buy">
+            Get the Book
+          </a>
+          <button
+            type="button"
+            id="mobile-menu-btn"
+            class="menu-toggle"
+            aria-expanded="false"
+            aria-controls="mobile-nav"
+            aria-label="Open menu"
+          >
+            <svg
+              id="menu-icon-open"
+              width="20"
+              height="20"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <line x1="3" y1="6" x2="21" y2="6"></line>
+              <line x1="3" y1="12" x2="21" y2="12"></line>
+              <line x1="3" y1="18" x2="21" y2="18"></line>
+            </svg>
+            <svg
+              id="menu-icon-close"
+              width="20"
+              height="20"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+              hidden
+            >
+              <line x1="18" y1="6" x2="6" y2="18"></line>
+              <line x1="6" y1="6" x2="18" y2="18"></line>
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile Dropdown Navigation -->
+      <nav id="mobile-nav" class="mobile-nav" aria-label="Mobile navigation" hidden>
+        <div class="mobile-nav-list">
+          <a href="#story" class="mobile-nav-link" data-nav="#story">The Story</a>
+          <a href="#characters" class="mobile-nav-link" data-nav="#characters">Characters</a>
+          <a href="#author" class="mobile-nav-link" data-nav="#author">About</a>
+          <a href="#buy" class="btn-park-green mobile-nav-cta" data-nav="#buy">
+            Get the Book
+          </a>
+        </div>
+      </nav>
+    </header>
+
+    <!-- ======================================================================
+         MAIN HOME VIEW (SECTIONS 2–5)
+         ====================================================================== -->
+    <main id="view-home">
+      <!-- ====================================================================
+           SECTION 2: HERO & BOOK OVERVIEW (#story)
+           Swap hero background at images/playground-bg.jpg
+           Swap book cover image at images/book-cover.jpg
+           ==================================================================== -->
+      <section id="story" class="hero-section">
+        <div class="hero-bg-layer" aria-hidden="true">
+          <img
+            src="images/playground-bg.jpg"
+            alt=""
+            class="hero-bg-image"
+          />
+          <div class="hero-bg-fade"></div>
+        </div>
+
+        <div class="container hero-content">
+          <div class="hero-grid">
+            <!-- Left Column: Book Cover -->
+            <div class="hero-cover-col">
+              <div class="book-cover-frame">
+                <img
+                  src="images/book-cover.jpg"
+                  alt="The Playground Vote: Everyone Gets a Say hardcover book cover"
+                  class="book-cover-img"
+                />
+              </div>
+            </div>
+
+            <!-- Right Column: Tagline, Summary & Primary CTA -->
+            <div>
+              <p class="hero-kicker">
+                A Children&rsquo;s Story on Democracy and Fairness
+              </p>
+              <h1 class="hero-title headline-balance">The Playground Vote</h1>
+              <p class="hero-tagline">
+                <span class="gold-underline">Everyone Gets a Say</span>
+              </p>
+
+              <p class="hero-credits">
+                <span>Written by Traci S. McIlwain</span>
+                <span aria-hidden="true">&middot;</span>
+                <span>Illustrated by Kiddoreads</span>
+              </p>
+
+              <p class="hero-summary">
+                On a bright and lively playground, a disagreement near the slide
+                sparks a big question: should extra turns be earned by effort, or
+                shaped by fairness so everyone gets a fair chance? When a friend
+                steps up to help the group listen to one another, the children
+                gather in a circle, build a cardboard voting box, and discover
+                that every voice matters.
+              </p>
+
+              <div class="hero-actions">
+                <a href="#buy" class="btn-park-green btn-lg" data-nav="#buy">
+                  Order the Book
+                </a>
+                <a
+                  href="#characters"
+                  class="nav-link nav-link-strong"
+                  data-nav="#characters"
+                >
+                  Meet the Characters
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ====================================================================
+           SECTION 3: INTERACTIVE 7-CHARACTER EXPLORER (#characters)
+           Swap character badges in images/<name>.png
+           Clicking any portrait opens that character's Coming Soon view.
+           ==================================================================== -->
+      <section id="characters" class="characters-section">
+        <div class="container">
+          <div class="section-intro">
+            <h2 class="section-title headline-balance">
+              Meet the Friends on the Playground
+            </h2>
+            <p class="section-subtitle">
+              Select any character portrait below to preview their upcoming story
+              profile.
+            </p>
+          </div>
+
+          <div class="character-grid">
+            <button
+              type="button"
+              class="character-card"
+              data-character="asher"
+              aria-label="View Asher — Coming soon"
+            >
+              <div class="character-portrait-wrap">
+                <img
+                  src="images/asher.png"
+                  alt="Asher portrait badge from The Playground Vote"
+                  class="character-portrait-img"
+                  loading="lazy"
+                />
+              </div>
+              <span class="character-sub-label">Coming soon</span>
+            </button>
+
+            <button
+              type="button"
+              class="character-card"
+              data-character="carl"
+              aria-label="View Carl — Coming soon"
+            >
+              <div class="character-portrait-wrap">
+                <img
+                  src="images/carl.png"
+                  alt="Carl portrait badge from The Playground Vote"
+                  class="character-portrait-img"
+                  loading="lazy"
+                />
+              </div>
+              <span class="character-sub-label">Coming soon</span>
+            </button>
+
+            <button
+              type="button"
+              class="character-card"
+              data-character="carter"
+              aria-label="View Carter — Coming soon"
+            >
+              <div class="character-portrait-wrap">
+                <img
+                  src="images/carter.png"
+                  alt="Carter portrait badge from The Playground Vote"
+                  class="character-portrait-img"
+                  loading="lazy"
+                />
+              </div>
+              <span class="character-sub-label">Coming soon</span>
+            </button>
+
+            <button
+              type="button"
+              class="character-card"
+              data-character="erin"
+              aria-label="View Erin — Coming soon"
+            >
+              <div class="character-portrait-wrap">
+                <img
+                  src="images/erin.png"
+                  alt="Erin portrait badge from The Playground Vote"
+                  class="character-portrait-img"
+                  loading="lazy"
+                />
+              </div>
+              <span class="character-sub-label">Coming soon</span>
+            </button>
+
+            <button
+              type="button"
+              class="character-card"
+              data-character="keilan"
+              aria-label="View Keilan — Coming soon"
+            >
+              <div class="character-portrait-wrap">
+                <img
+                  src="images/keilan.png"
+                  alt="Keilan portrait badge from The Playground Vote"
+                  class="character-portrait-img"
+                  loading="lazy"
+                />
+              </div>
+              <span class="character-sub-label">Coming soon</span>
+            </button>
+
+            <button
+              type="button"
+              class="character-card"
+              data-character="mateo"
+              aria-label="View Mateo — Coming soon"
+            >
+              <div class="character-portrait-wrap">
+                <img
+                  src="images/mateo.png"
+                  alt="Mateo portrait badge from The Playground Vote"
+                  class="character-portrait-img"
+                  loading="lazy"
+                />
+              </div>
+              <span class="character-sub-label">Coming soon</span>
+            </button>
+
+            <button
+              type="button"
+              class="character-card"
+              data-character="zara"
+              aria-label="View Zara — Coming soon"
+            >
+              <div class="character-portrait-wrap">
+                <img
+                  src="images/zara.png"
+                  alt="Zara portrait badge from The Playground Vote"
+                  class="character-portrait-img"
+                  loading="lazy"
+                />
+              </div>
+              <span class="character-sub-label">Coming soon</span>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- ====================================================================
+           SECTION 4: ABOUT (#author)
+           Two-column section sourced directly from About.pdf.
+           ==================================================================== -->
+      <section id="author" class="about-section">
+        <div class="container">
+          <div class="about-heading-block">
+            <h2 class="section-title headline-balance">About the Creators</h2>
+            <div class="gold-rule" aria-hidden="true"></div>
+          </div>
+
+          <div class="about-grid">
+            <!-- Left Column: Creator Bio -->
+            <div>
+              <p class="about-label">A Note About the Creator</p>
+              <h3 class="about-name">Traci S. McIlwain</h3>
+
+              <div class="about-copy">
+                <p>
+                  Traci S. McIlwain is a chef, restaurateur, and entrepreneur
+                  with more than 30 years of experience in the culinary and
+                  hospitality industry.
+                </p>
+                <p>
+                  Raised in New York, Traci has spent much of his life building
+                  businesses, creating experiences, and connecting with people
+                  through food. Beyond his culinary career, he has also found
+                  fulfillment in mentoring young people, including working with
+                  at-risk youth through an after-school program in Miami&rsquo;s
+                  Allapattah community, where he shared lessons in cooking,
+                  nutrition, and life skills.
+                </p>
+                <p>
+                  The Playground Vote: Everyone Gets a Say was born out of a
+                  simple belief: children deserve to understand that their voices
+                  matter. Traci was inspired to create this book because he
+                  recognized a need for a story that introduces young readers to
+                  the ideas of participation, fairness, listening to others, and
+                  the importance of having a voice.
+                </p>
+                <p>
+                  He didn&rsquo;t set out to become a writer. He simply had an
+                  idea, believed it was worth sharing, and wanted to create
+                  something that could encourage children to think, participate,
+                  and understand that everyone deserves a say.
+                </p>
+              </div>
+            </div>
+
+            <!-- Right Column: Illustrator Bio & Story Values -->
+            <div class="about-illustrator">
+              <p class="about-label">Our Illustrator</p>
+              <h3 class="about-name">Ika Rose</h3>
+              <p class="about-studio">Kiddoreads</p>
+
+              <div class="about-copy">
+                <p>
+                  Ika Rose is a professional illustrator specializing in
+                  Children&rsquo;s Books and Streaming Graphics. Having completed
+                  over 500 projects worldwide, she helps authors and creators
+                  transform their ideas into vibrant, expressive, hand-drawn
+                  artwork.
+                </p>
+                <p>
+                  From heartwarming picture book illustrations to custom channel
+                  graphics, Ika brings imagination, warmth, and storytelling to
+                  every piece she creates.
+                </p>
+              </div>
+
+              <div class="about-values">
+                <p class="about-values-label">Story Values</p>
+                <p class="about-values-text">
+                  Inclusivity &middot; Fairness &middot; Democracy &middot;
+                  Community
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ====================================================================
+           SECTION 5: WHERE TO BUY (#buy) & FOOTER
+           Replace href links below with your direct ISBN product pages anytime.
+           ==================================================================== -->
+      <section id="buy" class="buy-section">
+        <div class="container container-buy">
+          <div class="buy-panel">
+            <p class="buy-kicker">Get the Book</p>
+            <h2 class="section-title headline-balance">
+              Bring The Playground Vote Home
+            </h2>
+            <p class="buy-subtitle">
+              Choose your favorite bookseller to order a copy for your family,
+              classroom, or neighborhood library.
+            </p>
+
+            <div class="retailer-grid">
+              <a
+                href="https://www.amazon.com/s?k=The+Playground+Vote+Traci+S+McIlwain"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn-retailer-primary"
+              >
+                <span class="retailer-name">
+                  Amazon
+                  <svg
+                    width="16"
+                    height="16"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                  >
+                    <line x1="7" y1="17" x2="17" y2="7"></line>
+                    <polyline points="7 7 17 7 17 17"></polyline>
+                  </svg>
+                </span>
+                <span class="retailer-sub">Print &amp; online ordering</span>
+              </a>
+
+              <a
+                href="https://www.barnesandnoble.com/s/The+Playground+Vote+Traci+S+McIlwain"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn-retailer"
+              >
+                <span class="retailer-name">
+                  Barnes &amp; Noble
+                  <svg
+                    width="16"
+                    height="16"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                  >
+                    <line x1="7" y1="17" x2="17" y2="7"></line>
+                    <polyline points="7 7 17 7 17 17"></polyline>
+                  </svg>
+                </span>
+                <span class="retailer-sub">Online &amp; in-store pickup</span>
+              </a>
+
+              <a
+                href="https://bookshop.org/books?keywords=The+Playground+Vote+Traci+S+McIlwain"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn-retailer"
+              >
+                <span class="retailer-name">
+                  Local Indie Bookstores
+                  <svg
+                    width="16"
+                    height="16"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                  >
+                    <line x1="7" y1="17" x2="17" y2="7"></line>
+                    <polyline points="7 7 17 7 17 17"></polyline>
+                  </svg>
+                </span>
+                <span class="retailer-sub">
+                  Support neighborhood shops via Bookshop.org
+                </span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Quiet Footer with Logo, Legal Links & Enlarged Kid Safe Badge -->
+      <footer class="site-footer">
+        <div class="container">
+          <div class="footer-top">
+            <div>
+              <div class="footer-brand">
+                <img
+                  src="images/logo.jpg"
+                  alt="The Playground Vote slide icon"
+                  class="footer-logo"
+                />
+                <span class="brand-wordmark">The Playground Vote</span>
+              </div>
+              <nav class="footer-nav" aria-label="Footer navigation">
+                <a href="#story" data-nav="#story">The Story</a>
+                <a href="#characters" data-nav="#characters">Characters</a>
+                <a href="#author" data-nav="#author">About</a>
+                <a href="#buy" data-nav="#buy">Get the Book</a>
+                <a href="#privacy-policy" data-nav="#privacy-policy">
+                  Privacy Policy
+                </a>
+                <a href="#terms-of-service" data-nav="#terms-of-service">
+                  Terms of Service
+                </a>
+              </nav>
+            </div>
+
+            <div class="footer-badge-block">
+              <a
+                href="#privacy-policy"
+                class="kid-safe-badge-link"
+                aria-label="View our Privacy Policy"
+                data-nav="#privacy-policy"
+              >
+                <img
+                  src="images/kid-safe-badge.png"
+                  alt="Our Privacy Promise — Kid Safe Site"
+                  class="kid-safe-badge-img"
+                />
+              </a>
+              <div class="footer-badge-copy">
+                <p class="footer-badge-title">Kid Safe Privacy Promise</p>
+                <p>
+                  Family-friendly site. No ads, no accounts, and no personal
+                  data collected.
+                </p>
+                <a
+                  href="#privacy-policy"
+                  class="nav-link nav-link-green"
+                  data-nav="#privacy-policy"
+                >
+                  Read our Privacy Policy
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <div class="footer-bottom">
+            <p>&copy; 2026 Traci S. McIlwain &amp; Kiddoreads. All rights reserved.</p>
+          </div>
+        </div>
+      </footer>
+    </main>
+
+    <!-- ======================================================================
+         CHARACTER COMING SOON VIEW (#character/<slug>)
+         Shown when any of the 7 character portraits is clicked.
+         ====================================================================== -->
+    <main id="view-character" class="subpage" hidden>
+      <div class="container container-character">
+        <button type="button" class="nav-link nav-link-strong back-link" data-nav="#characters">
+          <svg
+            width="16"
+            height="16"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            aria-hidden="true"
+          >
+            <line x1="19" y1="12" x2="5" y2="12"></line>
+            <polyline points="12 19 5 12 12 5"></polyline>
+          </svg>
+          <span>Back to all characters</span>
+        </button>
+
+        <div class="surface-card">
+          <div class="coming-soon-grid">
+            <div class="coming-soon-portrait">
+              <img
+                id="char-detail-img"
+                src="images/asher.png"
+                alt="Character portrait badge"
+              />
+            </div>
+
+            <div class="coming-soon-text">
+              <p class="about-label">Character Profile &middot; Coming Soon</p>
+              <h1 id="char-detail-title" class="policy-title headline-balance">
+                Character Story Page Is Coming Soon
+              </h1>
+              <p id="char-detail-msg" class="text-muted">
+                We are preparing this character&rsquo;s full profile, favorite
+                playground moments, and reader discussion prompts.
+              </p>
+
+              <div class="coming-soon-actions">
+                <a href="#buy" class="btn-park-green" data-nav="#buy">
+                  Order the Book
+                </a>
+                <button type="button" class="btn-outline" data-nav="#characters">
+                  Explore All 7 Friends
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <section class="other-friends" aria-labelledby="other-friends-heading">
+          <h2 id="other-friends-heading" class="other-friends-title">
+            Other Friends on the Playground
+          </h2>
+          <div id="other-friends-grid" class="other-friends-grid"></div>
+        </section>
+      </div>
+    </main>
+
+    <!-- ======================================================================
+         PRIVACY POLICY VIEW (#privacy-policy)
+         Replace the bracketed placeholders below with your final details.
+         ====================================================================== -->
+    <main id="view-privacy" class="subpage" hidden>
+      <div class="container container-reading">
+        <button type="button" class="nav-link nav-link-strong back-link" data-nav="#story">
+          <svg
+            width="16"
+            height="16"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            aria-hidden="true"
+          >
+            <line x1="19" y1="12" x2="5" y2="12"></line>
+            <polyline points="12 19 5 12 12 5"></polyline>
+          </svg>
+          <span>Back to home</span>
+        </button>
+
+        <article class="surface-card">
+          <div class="policy-header policy-header-with-badge">
+            <img
+              src="images/kid-safe-badge.png"
+              alt="Our Privacy Promise — Kid Safe Site"
+              class="policy-badge"
+            />
+            <div>
+              <h1 class="policy-title headline-balance">Privacy Policy</h1>
+              <p class="policy-date">Effective Date: [Insert Date]</p>
+            </div>
+          </div>
+
+          <div class="policy-body">
+            <p>
+              [Insert Website Name] (&ldquo;we,&rdquo; &ldquo;our,&rdquo; or
+              &ldquo;us&rdquo;) is committed to providing a safe, kid-friendly
+              online experience. This Privacy Policy explains our data practices
+              regarding visitors to [Insert Website URL].
+            </p>
+
+            <section>
+              <h2>1. Kid-Safe Browsing &amp; Zero Tracking</h2>
+              <p>
+                We are designed to be kid-safe and adhere to the Children&rsquo;s
+                Online Privacy Protection Act (COPPA). We do not collect, store,
+                track, or share any personal identification or personal data from
+                children or general website visitors.
+              </p>
+              <p>Specifically, we do not collect from website browsers:</p>
+              <ul>
+                <li>Names, email addresses, phone numbers, or physical addresses</li>
+                <li>
+                  Persistent identifiers, including cookies, IP addresses, or
+                  device IDs
+                </li>
+                <li>Geolocation information</li>
+                <li>Biometrics, photos, videos, or audio recordings</li>
+                <li>
+                  Any other personally identifying features or behavioral tracking
+                  data
+                </li>
+              </ul>
+              <p>
+                We do not build behavioral profiles, serve targeted ads, or sell
+                or rent personal information to third parties.
+              </p>
+            </section>
+
+            <section>
+              <h2>2. Optional Parent Contact &amp; Updates</h2>
+              <p>
+                We may occasionally offer an optional sign-up feature strictly
+                intended for parents and adult guardians who wish to receive
+                updates about new learning resources or new products.
+              </p>
+              <ul>
+                <li>
+                  <strong>Voluntary Opt-In Only:</strong> We only collect contact
+                  information (such as a parent&rsquo;s name and email address) if
+                  a parent or guardian voluntarily submits it and gives explicit
+                  permission to be contacted.
+                </li>
+                <li>
+                  <strong>Limited Purpose:</strong> This information is used
+                  solely to send the requested updates about our learning
+                  resources and products. It is never shared, sold, or used for
+                  third-party marketing.
+                </li>
+                <li>
+                  <strong>Easy Opt-Out &amp; Deletion:</strong> Parents may
+                  unsubscribe from updates or request that we delete their contact
+                  information at any time by clicking the unsubscribe link in our
+                  emails or contacting us directly using the details below.
+                </li>
+              </ul>
+            </section>
+
+            <section>
+              <h2>3. Parent Shopping Portal &amp; Third-Party Storefront</h2>
+              <p>
+                Our website includes a shopping portal intended for parents and
+                adult guardians. When a user accesses the shopping portal, they
+                are redirected away from our website to an external storefront
+                hosted and operated by an independent third-party provider based
+                in the United States.
+              </p>
+              <ul>
+                <li>
+                  <strong>Independent Data Practices:</strong> That third-party
+                  provider operates independently and is responsible for
+                  compliance with applicable U.S. online data privacy and payment
+                  security laws.
+                </li>
+                <li>
+                  <strong>Review Their Policies:</strong> Once you leave our
+                  website and enter the third-party storefront, our Privacy Policy
+                  no longer applies. We strongly encourage parents and guardians
+                  to review the Privacy Policy and Terms of Use of that
+                  third-party storefront and payment processor before providing
+                  any personal or payment information.
+                </li>
+              </ul>
+            </section>
+
+            <section>
+              <h2>4. Changes to This Privacy Policy</h2>
+              <p>
+                We may update this Privacy Policy from time to time to reflect
+                changes to our website or legal requirements. Any updates will be
+                posted on this page with an updated effective date.
+              </p>
+            </section>
+
+            <section>
+              <h2>5. Contact Us</h2>
+              <p>
+                If you have any questions about this Privacy Policy, wish to
+                review or delete parent contact details, or have questions about
+                our kid-safe practices, please contact us at:
+              </p>
+              <div class="policy-contact-list">
+                <p><strong>Email:</strong> [Insert Contact Email]</p>
+                <p><strong>Phone:</strong> [Insert Phone Number]</p>
+                <p><strong>Mailing Address:</strong> [Insert Mailing Address]</p>
+              </div>
+            </section>
+          </div>
+
+          <div class="policy-footer">
+            <button type="button" class="btn-park-green" data-nav="#story">
+              Return to The Playground Vote
+            </button>
+          </div>
+        </article>
+      </div>
+    </main>
+
+    <!-- ======================================================================
+         TERMS OF SERVICE VIEW (#terms-of-service)
+         Replace the bracketed placeholders below with your final details.
+         ====================================================================== -->
+    <main id="view-terms" class="subpage" hidden>
+      <div class="container container-reading">
+        <button type="button" class="nav-link nav-link-strong back-link" data-nav="#story">
+          <svg
+            width="16"
+            height="16"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            aria-hidden="true"
+          >
+            <line x1="19" y1="12" x2="5" y2="12"></line>
+            <polyline points="12 19 5 12 12 5"></polyline>
+          </svg>
+          <span>Back to home</span>
+        </button>
+
+        <article class="surface-card">
+          <div class="policy-header">
+            <div>
+              <h1 class="policy-title headline-balance">
+                Terms of Service &mdash; The Playground Vote
+              </h1>
+              <p class="policy-date">Effective Date: [Insert Date]</p>
+            </div>
+          </div>
+
+          <div class="policy-body">
+            <p>
+              Welcome to the website for <em>The Playground Vote</em> (&ldquo;the
+              Site&rdquo;), operated by [Your Name or Business Name]
+              (&ldquo;we,&rdquo; &ldquo;us,&rdquo; or &ldquo;our&rdquo;). By
+              accessing or using this Site, you agree to these Terms of Service.
+              If you do not agree, please do not use the Site.
+            </p>
+
+            <section>
+              <h2>1. Who May Use This Site</h2>
+              <p>
+                This Site is a read-only, informational website designed for
+                readers, parents, educators, and young audiences. You do not need
+                an account to browse, and we do not ask visitors to submit
+                personal information. If a child uses this Site, we expect a
+                parent or legal guardian to supervise their browsing.
+              </p>
+            </section>
+
+            <section>
+              <h2>2. Intellectual Property</h2>
+              <p>
+                All content on this Site&mdash;including the title
+                <em>The Playground Vote</em>, text, illustrations, characters,
+                artwork, logos, and layout&mdash;is protected by copyright and
+                other intellectual property laws and belongs to [Your Name or
+                Business Name] or our licensors.
+              </p>
+              <ul>
+                <li>
+                  <strong>You may:</strong> Browse, read, and share links to the
+                  Site for personal, non-commercial, or classroom use.
+                </li>
+                <li>
+                  <strong>You may not:</strong> Copy, reproduce, distribute, sell,
+                  modify, or train AI models on any text, artwork, or other
+                  content from this Site without our prior written permission.
+                </li>
+              </ul>
+            </section>
+
+            <section>
+              <h2>3. Acceptable Use</h2>
+              <p>You agree not to:</p>
+              <ul>
+                <li>
+                  Attempt to disrupt, overload, hack, or gain unauthorized access
+                  to the Site or its hosting infrastructure.
+                </li>
+                <li>
+                  Use automated scrapers or bots to extract content from the Site.
+                </li>
+                <li>
+                  Use the Site for any unlawful purpose or to impersonate us.
+                </li>
+              </ul>
+            </section>
+
+            <section>
+              <h2>4. Third-Party Links</h2>
+              <p>
+                If this Site includes links to external websites (such as
+                bookstores, retailers, or publisher pages), those sites are
+                operated by third parties with their own terms and privacy
+                practices. We are not responsible for their content, availability,
+                or policies.
+              </p>
+            </section>
+
+            <section>
+              <h2>5. No Warranties &amp; Limitation of Liability</h2>
+              <p>
+                This Site is provided &ldquo;as is&rdquo; and &ldquo;as
+                available&rdquo; without warranties of any kind. We do not
+                guarantee that the Site will always be uninterrupted or
+                error-free. To the fullest extent permitted by law, [Your Name or
+                Business Name] will not be liable for any damages arising from
+                your use of, or inability to use, this Site.
+              </p>
+            </section>
+
+            <section>
+              <h2>6. Changes to These Terms</h2>
+              <p>
+                We may update these Terms of Service from time to time. When we
+                do, we will update the &ldquo;Effective Date&rdquo; at the top of
+                this page. Continued use of the Site after changes are posted
+                means you accept the updated terms.
+              </p>
+            </section>
+
+            <section>
+              <h2>7. Governing Law</h2>
+              <p>
+                These Terms are governed by the laws of [Your State/Country],
+                without regard to its conflict-of-law rules.
+              </p>
+            </section>
+
+            <section>
+              <h2>8. Contact</h2>
+              <p>
+                If you have questions about these Terms or permission requests
+                regarding <em>The Playground Vote</em>, please contact us at [Your
+                Email Address or Contact Method].
+              </p>
+            </section>
+          </div>
+
+          <div class="policy-footer">
+            <button type="button" class="btn-park-green" data-nav="#story">
+              Return to The Playground Vote
+            </button>
+          </div>
+        </article>
+      </div>
+    </main>
+
+    <!-- ======================================================================
+         VANILLA JAVASCRIPT: Hash Routing & Mobile Menu Toggle (zero frameworks)
+         ====================================================================== -->
+    <script>
+      (function () {
+        var CHARACTERS = [
+          {
+            slug: 'asher',
+            name: 'Asher',
+            image: 'images/asher.png',
+            alt: 'Asher portrait badge from The Playground Vote',
+          },
+          {
+            slug: 'carl',
+            name: 'Carl',
+            image: 'images/carl.png',
+            alt: 'Carl portrait badge from The Playground Vote',
+          },
+          {
+            slug: 'carter',
+            name: 'Carter',
+            image: 'images/carter.png',
+            alt: 'Carter portrait badge from The Playground Vote',
+          },
+          {
+            slug: 'erin',
+            name: 'Erin',
+            image: 'images/erin.png',
+            alt: 'Erin portrait badge from The Playground Vote',
+          },
+          {
+            slug: 'keilan',
+            name: 'Keilan',
+            image: 'images/keilan.png',
+            alt: 'Keilan portrait badge from The Playground Vote',
+          },
+          {
+            slug: 'mateo',
+            name: 'Mateo',
+            image: 'images/mateo.png',
+            alt: 'Mateo portrait badge from The Playground Vote',
+          },
+          {
+            slug: 'zara',
+            name: 'Zara',
+            image: 'images/zara.png',
+            alt: 'Zara portrait badge from The Playground Vote',
+          },
+        ];
+
+        var viewHome = document.getElementById('view-home');
+        var viewCharacter = document.getElementById('view-character');
+        var viewPrivacy = document.getElementById('view-privacy');
+        var viewTerms = document.getElementById('view-terms');
+        var mobileBtn = document.getElementById('mobile-menu-btn');
+        var mobileNav = document.getElementById('mobile-nav');
+        var iconOpen = document.getElementById('menu-icon-open');
+        var iconClose = document.getElementById('menu-icon-close');
+
+        function closeMobileMenu() {
+          mobileNav.hidden = true;
+          mobileBtn.setAttribute('aria-expanded', 'false');
+          mobileBtn.setAttribute('aria-label', 'Open menu');
+          iconOpen.hidden = false;
+          iconClose.hidden = true;
+        }
+
+        mobileBtn.addEventListener('click', function () {
+          var isOpen = !mobileNav.hidden;
+          if (isOpen) {
+            closeMobileMenu();
+          } else {
+            mobileNav.hidden = false;
+            mobileBtn.setAttribute('aria-expanded', 'true');
+            mobileBtn.setAttribute('aria-label', 'Close menu');
+            iconOpen.hidden = true;
+            iconClose.hidden = false;
+          }
+        });
+
+        function renderCharacterView(character) {
+          document.getElementById('char-detail-img').src = character.image;
+          document.getElementById('char-detail-img').alt = character.alt;
+          document.getElementById('char-detail-title').textContent =
+            character.name + '\u2019s Story Page Is Coming Soon';
+          document.getElementById('char-detail-msg').textContent =
+            'We are preparing ' +
+            character.name +
+            '\u2019s full character profile, favorite playground moments, and reader discussion prompts. Check back soon to learn more about ' +
+            character.name +
+            '.';
+
+          var grid = document.getElementById('other-friends-grid');
+          grid.innerHTML = '';
+          CHARACTERS.forEach(function (friend) {
+            if (friend.slug === character.slug) return;
+            var btn = document.createElement('button');
+            btn.type = 'button';
+            btn.className = 'mini-character-card';
+            btn.setAttribute('aria-label', 'View ' + friend.name + ' — Coming soon');
+            btn.addEventListener('click', function () {
+              navigateTo('#character/' + friend.slug);
+            });
+            var img = document.createElement('img');
+            img.src = friend.image;
+            img.alt = friend.alt;
+            img.loading = 'lazy';
+            btn.appendChild(img);
+            grid.appendChild(btn);
+          });
+        }
+
+        function applyRoute(hash, shouldScroll) {
+          var cleanHash = (hash || '').trim().toLowerCase();
+          viewHome.hidden = true;
+          viewCharacter.hidden = true;
+          viewPrivacy.hidden = true;
+          viewTerms.hidden = true;
+
+          if (cleanHash === '#privacy-policy') {
+            viewPrivacy.hidden = false;
+            if (shouldScroll) window.scrollTo({top: 0, behavior: 'smooth'});
+            return;
+          }
+
+          if (cleanHash === '#terms-of-service') {
+            viewTerms.hidden = false;
+            if (shouldScroll) window.scrollTo({top: 0, behavior: 'smooth'});
+            return;
+          }
+
+          if (cleanHash.indexOf('#character/') === 0) {
+            var slug = cleanHash.replace('#character/', '');
+            var found = null;
+            for (var i = 0; i < CHARACTERS.length; i++) {
+              if (CHARACTERS[i].slug === slug) {
+                found = CHARACTERS[i];
+                break;
+              }
+            }
+            if (found) {
+              renderCharacterView(found);
+              viewCharacter.hidden = false;
+              if (shouldScroll) window.scrollTo({top: 0, behavior: 'smooth'});
+              return;
+            }
+          }
+
+          viewHome.hidden = false;
+          if (shouldScroll) {
+            var targetId = cleanHash.replace('#', '');
+            if (targetId) {
+              var el = document.getElementById(targetId);
+              if (el) {
+                window.requestAnimationFrame(function () {
+                  el.scrollIntoView({behavior: 'smooth', block: 'start'});
+                });
+                return;
+              }
+            }
+            window.scrollTo({top: 0, behavior: 'smooth'});
+          }
+        }
+
+        function navigateTo(hash) {
+          closeMobileMenu();
+          if (window.location.hash !== hash) {
+            window.history.pushState(null, '', hash);
+          }
+          applyRoute(hash, true);
+        }
+
+        // Bind navigation links and buttons
+        document.querySelectorAll('[data-nav]').forEach(function (el) {
+          el.addEventListener('click', function (event) {
+            event.preventDefault();
+            navigateTo(el.getAttribute('data-nav'));
+          });
+        });
+
+        // Bind homepage character cards
+        document.querySelectorAll('[data-character]').forEach(function (el) {
+          el.addEventListener('click', function () {
+            navigateTo('#character/' + el.getAttribute('data-character'));
+          });
+        });
+
+        // Support browser Back / Forward buttons
+        window.addEventListener('hashchange', function () {
+          applyRoute(window.location.hash, true);
+        });
+
+        // Initial render from current URL hash
+        applyRoute(window.location.hash, false);
+      })();
+    </script>
+  </body>
+</html>
