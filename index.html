@@ -124,11 +124,15 @@
             <!-- Left Column: Book Cover -->
             <div class="hero-cover-col">
               <div class="book-cover-frame">
+              <picture>
+                <source media="(min-width: 1024px)" srcset="images/full-cover.webp" />
+                <source media="(min-width: 640px)" srcset="images/tablet-hero.webp" />
                 <img
-                  src="images/book-cover.jpg"
-                  alt="The Playground Vote: Everyone Gets a Say hardcover book cover"
+                  src="images/phone-hero.webp"
+                  alt="The Playground Vote: Everyone Gets a Say book cover"
                   class="book-cover-img"
                 />
+              </picture>
               </div>
             </div>
 
