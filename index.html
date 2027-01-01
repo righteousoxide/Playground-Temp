@@ -516,12 +516,16 @@
           <div class="footer-top">
             <div>
               <div class="footer-brand">
-                <img
-                  src="images/logo.jpg"
-                  alt="The Playground Vote slide icon"
-                  class="footer-logo"
-                />
-                <span class="brand-wordmark">The Playground Vote</span>
+        <picture>
+          <source media="(min-width: 1024px)" srcset="images/title-desktop.webp" />
+          <source media="(min-width: 640px)" srcset="images/title-tablet.webp" />
+          <img
+            src="images/title-phone.webp"
+            alt="The Playground Vote — Everyone Gets a Say"
+            class="footer-logo"
+          />
+        </picture>
+      </div>
               </div>
               <nav class="footer-nav" aria-label="Footer navigation">
                 <a href="#story" data-nav="#story">The Story</a>
